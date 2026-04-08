@@ -1,3 +1,17 @@
+# Frontend Clone Project
+
+This is a frontend clone inspired by UltraEdit website.
+
+## 🔗 Live Demo
+(Add your link here)
+
+## 💻 Tech Used
+- HTML
+- CSS
+
+## 📸 Preview
+(Add screenshot here)
+
 <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/24c97d18-24bb-4304-9f13-7ae00b58d7b6" />
 <br>
 <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/972ab883-5d0b-4b64-b416-edea218637fe" />
